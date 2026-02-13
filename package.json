@@ -1,0 +1,53 @@
+{
+  "name": "hashline",
+  "version": "0.1.0",
+  "description": "Content-hash-tagged line references for safe, verifiable file edits by LLMs",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "hashline": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "edit",
+    "hash",
+    "coding-agent",
+    "file-editing",
+    "content-hash"
+  ],
+  "author": "Vedanth Bora",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vedanthbora/hashline.git"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@vitest/coverage-v8": "^3.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
