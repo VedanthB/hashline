@@ -1,5 +1,9 @@
 # hashline
 
+[![npm version](https://img.shields.io/npm/v/hashline.svg)](https://www.npmjs.com/package/hashline)
+[![test coverage](https://img.shields.io/badge/coverage-95.89%25-brightgreen)](https://github.com/VedanthB/hashline)
+[![license](https://img.shields.io/npm/l/hashline.svg)](https://github.com/VedanthB/hashline/blob/main/LICENSE)
+
 Content-hash-tagged line references for safe, verifiable file edits by LLMs.
 
 ## The Problem
